@@ -32,7 +32,7 @@ images = ["images/open_graph_logo.png"]
 一番大きかったのは、私のことを覚えてくださる方がとても増えたことです。  
 面識のない方からも、声をかけていただけるようになりました。
 
-さらに、この登壇がきっかけとなって、[スクラムフェス金沢 2026]({{< ref "/2026/scrumfestkanazawa.md">}}) にも登壇することになりました。
+さらに、この登壇がきっかけとなって、[スクラムフェス金沢 2026 にも登壇]({{< ref "/2026/scrumfestkanazawa.md">}})することになりました。
 
 [人見知りな HUB おじさんが会話のハードルを超え、今度は誰かの踏み台になろうとする話 - Speaker Deck](https://speakerdeck.com/aokiplayer/hub-guy-as-a-stepping-stone)
 
