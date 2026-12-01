@@ -5,7 +5,7 @@
     <description>Recent content in コミュニティ on Yagamo Style</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Mon, 22 Jun 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0900</lastBuildDate>
     
 	  <atom:link href="https://yagamo-style.com/tags/%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3/index.xml" rel="self" type="application/rss+xml" />
     
@@ -14,6 +14,65 @@
         
       
     
+    
+    <item>
+      <title>多摩.dev で多摩川を味わうことになった（みんなで）</title>
+      <link>https://yagamo-style.com/2026/tamadev-advent-2026/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+      
+      <guid>https://yagamo-style.com/2026/tamadev-advent-2026/</guid>
+      <description>
+        
+        
+        &lt;h2&gt;はじめに&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;はじめに&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e3%81%af%e3%81%98%e3%82%81%e3%81%ab&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;&lt;a href=&#34;https://adventar.org/calendars/12773&#34;target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;多摩.dev Advent Calendar 2026&lt;/a&gt; の 1 日目の記事です。&lt;/p&gt;
+&lt;p&gt;多摩.dev の初回で、登壇の機会をいただきました。&lt;br&gt;
+その登壇をきっかけに多摩.dev の多様性と地域性を大切にする考えに触れ、12/13 の &lt;a href=&#34;https://tamadev.jp/events/20261213/&#34;target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;TechTAMA 2026 Conference&lt;/a&gt; では当日スタッフも務めることになりました。&lt;br&gt;
+また、多摩.dev で初めて、&lt;a href=&#34;https://x.com/asagayanaoki&#34;target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;髙橋さん&lt;/a&gt; 以外が主催するイベントを開催することになりました。&lt;/p&gt;
+&lt;p&gt;この記事では、その経緯と、その中で考えたことを書いてみます。&lt;/p&gt;
+&lt;h2&gt;ネタ枠のつもりだった 10 分トーク&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;ネタ枠のつもりだった-10-分トーク&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e3%83%8d%e3%82%bf%e6%9e%a0%e3%81%ae%e3%81%a4%e3%82%82%e3%82%8a%e3%81%a0%e3%81%a3%e3%81%9f-10-%e5%88%86%e3%83%88%e3%83%bc%e3%82%af&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;多摩.dev の第 1 回では、「多摩ニュータウンを、味わう」というタイトルで、野食材に関する 10 分のトークをしました。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://speakerdeck.com/aokiplayer/tasting-tama-new-town&#34;target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;多摩ニュータウンを、味わう - Speaker Deck&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;多摩.dev の募集には「こんなトークも歓迎です」という例が挙がっていて、それを真に受けて、IT やテクノロジーとはまったく関係のない話をしました（スクラムの話は無理矢理ねじ込んだ）。&lt;br&gt;
+多様性を大切にしているとは言え、初回からそこを攻める人はなかなかいないだろうと思ったので、だったら私がファーストペンギンになろうという気持ちからの登壇でした。&lt;/p&gt;
+&lt;p&gt;意外にも、これがエンジニアの皆さんの興味を引いたようでした。&lt;br&gt;
+懇親会で Tamagawa.dev の &lt;a href=&#34;https://x.com/iwonder118&#34;target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Wonder さん&lt;/a&gt; にも背中を押していただき、Tamagawa.dev の第 1 回でも、その延長線上の話をしました。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://speakerdeck.com/aokiplayer/field-engineer-at-tamagawa&#34;target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;フィールドエンジニア at 多摩川 - Speaker Deck&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;登壇して得られたこと&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;登壇して得られたこと&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e7%99%bb%e5%a3%87%e3%81%97%e3%81%a6%e5%be%97%e3%82%89%e3%82%8c%e3%81%9f%e3%81%93%e3%81%a8&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;一番大きかったのは、私のことを覚えてくださる方がとても増えたことです。&lt;br&gt;
+面識のない方からも、声をかけていただけるようになりました。&lt;/p&gt;
+&lt;p&gt;さらに、この登壇がきっかけとなって、&lt;a href=&#34;https://yagamo-style.com/2026/scrumfestkanazawa/&#34;&gt;スクラムフェス金沢 2026&lt;/a&gt; にも登壇することになりました。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://speakerdeck.com/aokiplayer/hub-guy-as-a-stepping-stone&#34;target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;人見知りな HUB おじさんが会話のハードルを超え、今度は誰かの踏み台になろうとする話 - Speaker Deck&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;このあたりは 12/13 の TechTAMA 2026 Conference で登壇予定の内容でも触れる予定です。&lt;/p&gt;
+&lt;h2&gt;登壇は「楽しいから」でいい&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;登壇は楽しいからでいい&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e7%99%bb%e5%a3%87%e3%81%af%e6%a5%bd%e3%81%97%e3%81%84%e3%81%8b%e3%82%89%e3%81%a7%e3%81%84%e3%81%84&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;私は社内で「会社のプレゼンス向上のために、登壇やカンファレンス参加をしてみよう」と呼びかけています。&lt;br&gt;
+ただ、これらの活動がどのくらい会社のプレゼンス向上につながったのかは測りづらく、体力のある会社や、コミュニティへの貢献を大切にしている会社でない限り、組織的に進めるのは難しいと考えています。&lt;/p&gt;
+&lt;p&gt;だからこそ、会社のプレゼンス向上が目的になってしまうのではなく、「自分が楽しいから」というきっかけが大事なのかなと思っています。&lt;/p&gt;
+&lt;p&gt;私の場合、正直なところ自分の業務とはあまり関係のない話ばかりしているので、会社のプレゼンス向上にはまったく役に立っていません。&lt;br&gt;
+少なくとも今のところは、仕事の上でのキャリアにつながっている実感もありません。&lt;/p&gt;
+&lt;p&gt;でも、それはそれでいいのかなと考えています。&lt;/p&gt;
+&lt;h2&gt;多摩.dev で、イベントを主催することになった&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;多摩dev-でイベントを主催することになった&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e5%a4%9a%e6%91%a9dev-%e3%81%a7%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%82%92%e4%b8%bb%e5%82%ac%e3%81%99%e3%82%8b%e3%81%93%e3%81%a8%e3%81%ab%e3%81%aa%e3%81%a3%e3%81%9f&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;そして今回、多摩.dev のイベントを主催することになりました。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://tamadev.connpass.com/event/411544/&#34;target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;【永山開催】多摩.dev #6.1 多摩川の蕎麦を打つエンジニアの会 - connpass&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;日時: 2026/12/26（土）11:00 - 15:30 ごろ&lt;/li&gt;
+&lt;li&gt;会場: 多摩市消費生活センター 調理室（京王永山駅・小田急永山駅から徒歩約 3 分）&lt;/li&gt;
+&lt;li&gt;内容: 多摩川のシャクチリソバを使った蕎麦づくりと、試食・交流&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;実は、初回の多摩.dev で登壇した後から、&lt;a href=&#34;https://x.com/Kaitou1192&#34;target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Kaitou さん&lt;/a&gt; に「多摩川産のソバで蕎麦打ちをやろう」と何度かリクエストをいただいていました。&lt;br&gt;
+収穫できる時期になったので、じゃあせっかくなのでやってみよう、となったのが経緯です。&lt;/p&gt;
+&lt;p&gt;今回利用するシャクチリソバは、生態系被害防止外来種リストにも載っている外来植物です。&lt;br&gt;
+蕎麦づくりを楽しみつつ、多摩川（タマゾン川）の外来生物のことを考えるきっかけにもなればいいなと思っています。&lt;/p&gt;
+&lt;p&gt;私も蕎麦づくりは初めてなので、何が起こるかわかりません（練習もしましたが、惨憺たる結果に😱）。&lt;br&gt;
+失敗しても経験として楽しめる方、ぜひご参加ください。&lt;/p&gt;
+&lt;h2&gt;最後に&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;最後に&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e6%9c%80%e5%be%8c%e3%81%ab&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;登壇やアウトプットをしているから偉い、というわけではありません。&lt;br&gt;
+ゆるく自分の興味に従って参加していると、結果として今回の私のように、つながりが広がっていくこともあります。&lt;br&gt;
+それも、多様性を大切にする多摩.dev だからこそなのかなと思います。&lt;/p&gt;
+&lt;p&gt;ぜひ皆さんも、多摩.dev で、役に立つことも立たないことも、いろいろ楽しんでいきましょう。&lt;/p&gt;
+
+      </description>
+    </item>
     
     <item>
       <title>スクラムフェス金沢 2026 に、HUB おじさんとして登壇してきました</title>
