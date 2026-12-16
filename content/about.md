@@ -43,6 +43,9 @@ tags: []
 プロポーザル採択型のもの、先着順のもの、カンファレンス、勉強会、LT などさまざま登壇してます。
 
 ### 2026
+#### [TechTAMA 2026 Conference](https://tamadev.jp/events/20261213/)
+- [草を食べる話で広がった 人とのつながり -自己開示と HRT から場について考える-](https://speakerdeck.com/aokiplayer/eating-weeds-growing-connections)
+
 #### [スクラム祭り 2026 横浜トラック](https://www.scrummatsuri.org/)
 - [人は呼び方で行動が変わる -スクラムの前にある向き合い方-](https://speakerdeck.com/aokiplayer/the-stance-that-comes-before-scrum)
 
