@@ -1,0 +1,60 @@
+{{- /* 写真を並べて表示し、クリックで重ねて拡大する。
+     使い方: gallery "フォルダ名" "代替テキスト"（static/images/<フォルダ名>/ の写真をファイル名順に並べる） */ -}}
+{{- $dir := .Get 0 -}}
+{{- $alt := .Get 1 | default "写真" -}}
+{{- $id := printf "gallery-%d" .Ordinal -}}
+<div id="{{ $id }}" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(max(140px, 22%), 1fr)); gap: 8px; margin-top: 1rem;">
+{{- $n := 0 -}}
+{{- range sort (readDir (printf "static/images/%s" $dir)) "Name" -}}
+{{- if findRE `(?i)\.(jpe?g|png|webp)$` .Name -}}
+{{- $n = add $n 1 -}}
+{{- $src := printf "images/%s/%s" $dir .Name | relURL }}
+<a href="{{ $src }}"><img src="{{ $src }}" alt="{{ $alt }} {{ $n }}" loading="lazy" style="width: 100%; margin: 0;"></a>
+{{- end -}}
+{{- end }}
+</div>
+<dialog id="{{ $id }}-view" aria-label="{{ $alt }}" style="position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(0, 0, 0, 0.85);">
+<img alt="" style="position: absolute; inset: 0; margin: auto; max-width: 92vw; max-height: 88vh; border-radius: 4px;">
+<button type="button" data-act="close" aria-label="閉じる" style="position: absolute; top: 8px; right: 8px; width: 48px; height: 48px; font-size: 32px; line-height: 1; color: #fff; background: rgba(0, 0, 0, 0.5); border: 0; border-radius: 50%; cursor: pointer;">×</button>
+<button type="button" data-act="prev" aria-label="前の写真" style="position: absolute; top: calc(50% - 24px); left: 8px; width: 48px; height: 48px; font-size: 32px; line-height: 1; color: #fff; background: rgba(0, 0, 0, 0.5); border: 0; border-radius: 50%; cursor: pointer;">‹</button>
+<button type="button" data-act="next" aria-label="次の写真" style="position: absolute; top: calc(50% - 24px); right: 8px; width: 48px; height: 48px; font-size: 32px; line-height: 1; color: #fff; background: rgba(0, 0, 0, 0.5); border: 0; border-radius: 50%; cursor: pointer;">›</button>
+</dialog>
+<script>
+(() => {
+  const links = [...document.querySelectorAll('#{{ $id | safeJS }} a')];
+  const view = document.getElementById({{ printf "%s-view" $id }});
+  const img = view.querySelector('img');
+  const [close, prev, next] = ['close', 'prev', 'next'].map((act) => view.querySelector(`[data-act=${act}]`));
+  let now = 0;
+  const show = (i) => {
+    if (i < 0 || i >= links.length) return;
+    now = i;
+    img.src = links[now].href;
+    img.alt = links[now].querySelector('img').alt;
+    // 端の写真では、その先へ送るボタンを隠す
+    prev.hidden = now === 0;
+    next.hidden = now === links.length - 1;
+    if (view.open && (prev.hidden || next.hidden)) close.focus();
+  };
+  links.forEach((a, i) => a.addEventListener('click', (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    show(i);
+    view.showModal();
+    document.documentElement.style.overflow = 'hidden';
+  }));
+  view.addEventListener('click', (e) => {
+    const act = e.target.dataset.act;
+    if (act === 'prev') show(now - 1);
+    else if (act === 'next') show(now + 1);
+    else if (e.target !== img) view.close();
+  });
+  // ボタンが隠れてフォーカスが外れても効くように、document で受け取る
+  document.addEventListener('keydown', (e) => {
+    if (!view.open) return;
+    if (e.key === 'ArrowLeft') show(now - 1);
+    if (e.key === 'ArrowRight') show(now + 1);
+  });
+  view.addEventListener('close', () => { document.documentElement.style.overflow = ''; });
+})();
+</script>
