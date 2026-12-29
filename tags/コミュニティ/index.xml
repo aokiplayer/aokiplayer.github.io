@@ -5,7 +5,7 @@
     <description>Recent content in コミュニティ on Yagamo Style</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0900</lastBuildDate>
     
 	  <atom:link href="https://yagamo-style.com/tags/%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3/index.xml" rel="self" type="application/rss+xml" />
     
@@ -14,6 +14,157 @@
         
       
     
+    
+    <item>
+      <title>多摩川の蕎麦を打つエンジニアの会を開催しました</title>
+      <link>https://yagamo-style.com/2026/tamadev-soba-2026/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+      
+      <guid>https://yagamo-style.com/2026/tamadev-soba-2026/</guid>
+      <description>
+        
+        
+        &lt;h2&gt;はじめに&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;はじめに&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e3%81%af%e3%81%98%e3%82%81%e3%81%ab&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;2026/12/26（土）に、多摩.dev #6.1 として「多摩川の蕎麦を打つエンジニアの会」を開催しました。&lt;/p&gt;
+&lt;p&gt;詳しい経緯は、&lt;a href=&#34;https://yagamo-style.com/2026/tamadev-advent-2026/&#34;&gt;多摩.dev で多摩川を味わうことになった話&lt;/a&gt; に書いています。&lt;br&gt;
+また、当日の様子などは参加者の皆さんがレポートしてくれていますので、ここでは私の思いを記しておきます。&lt;/p&gt;
+&lt;h2&gt;イベント概要&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;イベント概要&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e6%a6%82%e8%a6%81&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;名称: &lt;a href=&#34;https://tamadev.connpass.com/event/411544/&#34;target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;多摩.dev #6.1 多摩川の蕎麦を打つエンジニアの会&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;日時: 2026/12/26（土）11:00 - 15:30&lt;/li&gt;
+&lt;li&gt;会場: 多摩市消費生活センター 調理室（ベルブ永山）&lt;/li&gt;
+&lt;li&gt;説明資料: &lt;a href=&#34;https://speakerdeck.com/aokiplayer/engineers-making-noodles-from-the-tama-river&#34;target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;多摩川の蕎麦を打つエンジニアの会（Speaker Deck）&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;イベント情報: &lt;a href=&#34;https://tamadev.jp/events/20261226/&#34;target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;多摩.dev #6.1 シャクチリソバ会（2026-12-26） | イベント | 多摩.dev&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;1,409g のシャクチリソバの実から、993g のそば粉がとれました&lt;/p&gt;
+&lt;div id=&#34;gallery-1&#34; style=&#34;display: grid; grid-template-columns: repeat(auto-fit, minmax(max(140px, 22%), 1fr)); gap: 8px; margin-top: 1rem;&#34;&gt;
+&lt;a href=&#34;https://yagamo-style.com/images/tamadev-soba-2026/calc/soba_2026_calc.png&#34;&gt;&lt;img src=&#34;https://yagamo-style.com/images/tamadev-soba-2026/calc/soba_2026_calc.png&#34; alt=&#34;そば打ち 分量計算の画面 1&#34; loading=&#34;lazy&#34; style=&#34;width: 100%; margin: 0;&#34;&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;dialog id=&#34;gallery-1-view&#34; aria-label=&#34;そば打ち 分量計算の画面&#34; style=&#34;position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(0, 0, 0, 0.85);&#34;&gt;
+&lt;img alt=&#34;&#34; style=&#34;position: absolute; inset: 0; margin: auto; max-width: 92vw; max-height: 88vh; border-radius: 4px;&#34;&gt;
+&lt;button type=&#34;button&#34; data-act=&#34;close&#34; aria-label=&#34;閉じる&#34; style=&#34;position: absolute; top: 8px; right: 8px; width: 48px; height: 48px; font-size: 32px; line-height: 1; color: #fff; background: rgba(0, 0, 0, 0.5); border: 0; border-radius: 50%; cursor: pointer;&#34;&gt;×&lt;/button&gt;
+&lt;button type=&#34;button&#34; data-act=&#34;prev&#34; aria-label=&#34;前の写真&#34; style=&#34;position: absolute; top: calc(50% - 24px); left: 8px; width: 48px; height: 48px; font-size: 32px; line-height: 1; color: #fff; background: rgba(0, 0, 0, 0.5); border: 0; border-radius: 50%; cursor: pointer;&#34;&gt;‹&lt;/button&gt;
+&lt;button type=&#34;button&#34; data-act=&#34;next&#34; aria-label=&#34;次の写真&#34; style=&#34;position: absolute; top: calc(50% - 24px); right: 8px; width: 48px; height: 48px; font-size: 32px; line-height: 1; color: #fff; background: rgba(0, 0, 0, 0.5); border: 0; border-radius: 50%; cursor: pointer;&#34;&gt;›&lt;/button&gt;
+&lt;/dialog&gt;
+&lt;script&gt;
+(() =&gt; {
+  const links = [...document.querySelectorAll(&#39;#gallery-1 a&#39;)];
+  const view = document.getElementById(&#34;gallery-1-view&#34;);
+  const img = view.querySelector(&#39;img&#39;);
+  const [close, prev, next] = [&#39;close&#39;, &#39;prev&#39;, &#39;next&#39;].map((act) =&gt; view.querySelector(`[data-act=${act}]`));
+  let now = 0;
+  const show = (i) =&gt; {
+    if (i &lt; 0 || i &gt;= links.length) return;
+    now = i;
+    img.src = links[now].href;
+    img.alt = links[now].querySelector(&#39;img&#39;).alt;
+    
+    prev.hidden = now === 0;
+    next.hidden = now === links.length - 1;
+    if (view.open &amp;&amp; (prev.hidden || next.hidden)) close.focus();
+  };
+  links.forEach((a, i) =&gt; a.addEventListener(&#39;click&#39;, (e) =&gt; {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    show(i);
+    view.showModal();
+    document.documentElement.style.overflow = &#39;hidden&#39;;
+  }));
+  view.addEventListener(&#39;click&#39;, (e) =&gt; {
+    const act = e.target.dataset.act;
+    if (act === &#39;prev&#39;) show(now - 1);
+    else if (act === &#39;next&#39;) show(now + 1);
+    else if (e.target !== img) view.close();
+  });
+  
+  document.addEventListener(&#39;keydown&#39;, (e) =&gt; {
+    if (!view.open) return;
+    if (e.key === &#39;ArrowLeft&#39;) show(now - 1);
+    if (e.key === &#39;ArrowRight&#39;) show(now + 1);
+  });
+  view.addEventListener(&#39;close&#39;, () =&gt; { document.documentElement.style.overflow = &#39;&#39;; });
+})();
+&lt;/script&gt;
+
+&lt;h2&gt;実は開催を悩んでいた&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;実は開催を悩んでいた&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e5%ae%9f%e3%81%af%e9%96%8b%e5%82%ac%e3%82%92%e6%82%a9%e3%82%93%e3%81%a7%e3%81%84%e3%81%9f&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;直前まで「多摩.dev 主催者の許可をいただいたとは言え、エンジニアコミュニティでこんなイベントを開催して良いのか」と悩んでました。&lt;/p&gt;
+&lt;p&gt;まったくエンジニアリングやテクノロジーとは関係がないイベントですし。
+スクラム的な要素を出すために、スプリントを回して時間内に 2 回蕎麦打ちをする、なんていうことも考えました。&lt;/p&gt;
+&lt;h2&gt;やってよかった&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;やってよかった&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e3%82%84%e3%81%a3%e3%81%a6%e3%82%88%e3%81%8b%e3%81%a3%e3%81%9f&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;結果として、開催してよかったと思っています。&lt;/p&gt;
+&lt;p&gt;今回が多摩.dev 初参加で「このイベントが気になって参加した」という方がいらっしゃいました。
+通常回のみの実施であれば多摩.dev に参加いただけなかったかもしれないので、これまでリーチできなかった方に届いたというのが、大きな意義だったと感じています。&lt;/p&gt;
+&lt;p&gt;また、チームを組んでひとつのゴールに進んでいくという点で、通常の勉強会では得られない連帯感・一体感が生まれていました。
+これって、システム開発でも同じですよね。&lt;/p&gt;
+&lt;h2&gt;多摩.dev の提供する価値&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;多摩dev-の提供する価値&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e5%a4%9a%e6%91%a9dev-%e3%81%ae%e6%8f%90%e4%be%9b%e3%81%99%e3%82%8b%e4%be%a1%e5%80%a4&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;この一年、地域コミュニティがたくさん立ち上がりました。
+これらによって、「この地域だから時間的に都合がつく」というエンジニアがコミュニティに参加できるようになっており、素晴らしい流れですね。
+それぞれ雰囲気や実施内容も違うので、その違いを楽しむのも良いです。&lt;/p&gt;
+&lt;p&gt;その中で、多摩.dev は「多様性」への許容性と「多摩地域」へのリスペクトが高いと感じています。
+だからこそ私は今回のイベントを開催できましたし、このイベントだから参加したという方もいらっしゃいました。&lt;/p&gt;
+&lt;p&gt;最初は単に「自宅から近いから参加してみよう」という軽い気持ちでしたが、今はその価値に共感して参加し続けています。
+今後も、この多摩.dev の「多様性枠」として少しでも貢献していきたいと考えています。&lt;/p&gt;
+&lt;p&gt;またイベントやりましょう！&lt;/p&gt;
+&lt;h2&gt;当日の様子&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;当日の様子&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e5%bd%93%e6%97%a5%e3%81%ae%e6%a7%98%e5%ad%90&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;div id=&#34;gallery-2&#34; style=&#34;display: grid; grid-template-columns: repeat(auto-fit, minmax(max(140px, 22%), 1fr)); gap: 8px; margin-top: 1rem;&#34;&gt;
+&lt;a href=&#34;https://yagamo-style.com/images/tamadev-soba-2026/soba_2026_01.jpeg&#34;&gt;&lt;img src=&#34;https://yagamo-style.com/images/tamadev-soba-2026/soba_2026_01.jpeg&#34; alt=&#34;当日の様子 1&#34; loading=&#34;lazy&#34; style=&#34;width: 100%; margin: 0;&#34;&gt;&lt;/a&gt;
+&lt;a href=&#34;https://yagamo-style.com/images/tamadev-soba-2026/soba_2026_02.jpeg&#34;&gt;&lt;img src=&#34;https://yagamo-style.com/images/tamadev-soba-2026/soba_2026_02.jpeg&#34; alt=&#34;当日の様子 2&#34; loading=&#34;lazy&#34; style=&#34;width: 100%; margin: 0;&#34;&gt;&lt;/a&gt;
+&lt;a href=&#34;https://yagamo-style.com/images/tamadev-soba-2026/soba_2026_03.jpeg&#34;&gt;&lt;img src=&#34;https://yagamo-style.com/images/tamadev-soba-2026/soba_2026_03.jpeg&#34; alt=&#34;当日の様子 3&#34; loading=&#34;lazy&#34; style=&#34;width: 100%; margin: 0;&#34;&gt;&lt;/a&gt;
+&lt;a href=&#34;https://yagamo-style.com/images/tamadev-soba-2026/soba_2026_04.jpeg&#34;&gt;&lt;img src=&#34;https://yagamo-style.com/images/tamadev-soba-2026/soba_2026_04.jpeg&#34; alt=&#34;当日の様子 4&#34; loading=&#34;lazy&#34; style=&#34;width: 100%; margin: 0;&#34;&gt;&lt;/a&gt;
+&lt;a href=&#34;https://yagamo-style.com/images/tamadev-soba-2026/soba_2026_05.jpeg&#34;&gt;&lt;img src=&#34;https://yagamo-style.com/images/tamadev-soba-2026/soba_2026_05.jpeg&#34; alt=&#34;当日の様子 5&#34; loading=&#34;lazy&#34; style=&#34;width: 100%; margin: 0;&#34;&gt;&lt;/a&gt;
+&lt;a href=&#34;https://yagamo-style.com/images/tamadev-soba-2026/soba_2026_06.jpeg&#34;&gt;&lt;img src=&#34;https://yagamo-style.com/images/tamadev-soba-2026/soba_2026_06.jpeg&#34; alt=&#34;当日の様子 6&#34; loading=&#34;lazy&#34; style=&#34;width: 100%; margin: 0;&#34;&gt;&lt;/a&gt;
+&lt;a href=&#34;https://yagamo-style.com/images/tamadev-soba-2026/soba_2026_07.jpeg&#34;&gt;&lt;img src=&#34;https://yagamo-style.com/images/tamadev-soba-2026/soba_2026_07.jpeg&#34; alt=&#34;当日の様子 7&#34; loading=&#34;lazy&#34; style=&#34;width: 100%; margin: 0;&#34;&gt;&lt;/a&gt;
+&lt;a href=&#34;https://yagamo-style.com/images/tamadev-soba-2026/soba_2026_08.jpeg&#34;&gt;&lt;img src=&#34;https://yagamo-style.com/images/tamadev-soba-2026/soba_2026_08.jpeg&#34; alt=&#34;当日の様子 8&#34; loading=&#34;lazy&#34; style=&#34;width: 100%; margin: 0;&#34;&gt;&lt;/a&gt;
+&lt;/div&gt;
+&lt;dialog id=&#34;gallery-2-view&#34; aria-label=&#34;当日の様子&#34; style=&#34;position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(0, 0, 0, 0.85);&#34;&gt;
+&lt;img alt=&#34;&#34; style=&#34;position: absolute; inset: 0; margin: auto; max-width: 92vw; max-height: 88vh; border-radius: 4px;&#34;&gt;
+&lt;button type=&#34;button&#34; data-act=&#34;close&#34; aria-label=&#34;閉じる&#34; style=&#34;position: absolute; top: 8px; right: 8px; width: 48px; height: 48px; font-size: 32px; line-height: 1; color: #fff; background: rgba(0, 0, 0, 0.5); border: 0; border-radius: 50%; cursor: pointer;&#34;&gt;×&lt;/button&gt;
+&lt;button type=&#34;button&#34; data-act=&#34;prev&#34; aria-label=&#34;前の写真&#34; style=&#34;position: absolute; top: calc(50% - 24px); left: 8px; width: 48px; height: 48px; font-size: 32px; line-height: 1; color: #fff; background: rgba(0, 0, 0, 0.5); border: 0; border-radius: 50%; cursor: pointer;&#34;&gt;‹&lt;/button&gt;
+&lt;button type=&#34;button&#34; data-act=&#34;next&#34; aria-label=&#34;次の写真&#34; style=&#34;position: absolute; top: calc(50% - 24px); right: 8px; width: 48px; height: 48px; font-size: 32px; line-height: 1; color: #fff; background: rgba(0, 0, 0, 0.5); border: 0; border-radius: 50%; cursor: pointer;&#34;&gt;›&lt;/button&gt;
+&lt;/dialog&gt;
+&lt;script&gt;
+(() =&gt; {
+  const links = [...document.querySelectorAll(&#39;#gallery-2 a&#39;)];
+  const view = document.getElementById(&#34;gallery-2-view&#34;);
+  const img = view.querySelector(&#39;img&#39;);
+  const [close, prev, next] = [&#39;close&#39;, &#39;prev&#39;, &#39;next&#39;].map((act) =&gt; view.querySelector(`[data-act=${act}]`));
+  let now = 0;
+  const show = (i) =&gt; {
+    if (i &lt; 0 || i &gt;= links.length) return;
+    now = i;
+    img.src = links[now].href;
+    img.alt = links[now].querySelector(&#39;img&#39;).alt;
+    
+    prev.hidden = now === 0;
+    next.hidden = now === links.length - 1;
+    if (view.open &amp;&amp; (prev.hidden || next.hidden)) close.focus();
+  };
+  links.forEach((a, i) =&gt; a.addEventListener(&#39;click&#39;, (e) =&gt; {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    show(i);
+    view.showModal();
+    document.documentElement.style.overflow = &#39;hidden&#39;;
+  }));
+  view.addEventListener(&#39;click&#39;, (e) =&gt; {
+    const act = e.target.dataset.act;
+    if (act === &#39;prev&#39;) show(now - 1);
+    else if (act === &#39;next&#39;) show(now + 1);
+    else if (e.target !== img) view.close();
+  });
+  
+  document.addEventListener(&#39;keydown&#39;, (e) =&gt; {
+    if (!view.open) return;
+    if (e.key === &#39;ArrowLeft&#39;) show(now - 1);
+    if (e.key === &#39;ArrowRight&#39;) show(now + 1);
+  });
+  view.addEventListener(&#39;close&#39;, () =&gt; { document.documentElement.style.overflow = &#39;&#39;; });
+})();
+&lt;/script&gt;
+
+
+      </description>
+    </item>
     
     <item>
       <title>参加し続けていたら、思いがけないことが次々に起こった 2026 年</title>
