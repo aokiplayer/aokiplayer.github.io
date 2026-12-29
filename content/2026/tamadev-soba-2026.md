@@ -1,6 +1,6 @@
 +++
 title = "多摩川の蕎麦を打つエンジニアの会を開催しました"
-date = "2026-12-30T00:00:00+09:00"
+date = "2026-12-29T00:00:00+09:00"
 draft = false
 tags = [ "コミュニティ" ]
 images = ["images/open_graph_logo.png"]
