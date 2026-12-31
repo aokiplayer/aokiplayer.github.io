@@ -5,7 +5,7 @@
     <description>Recent content in 登壇 on Yagamo Style</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0900</lastBuildDate>
     
 	  <atom:link href="https://yagamo-style.com/tags/%E7%99%BB%E5%A3%87/index.xml" rel="self" type="application/rss+xml" />
     
@@ -14,6 +14,63 @@
         
       
     
+    
+    <item>
+      <title>TechTAMA 2026 Conference レポート（当日スタッフおよび登壇）</title>
+      <link>https://yagamo-style.com/2026/techtama-2026/</link>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+      
+      <guid>https://yagamo-style.com/2026/techtama-2026/</guid>
+      <description>
+        
+        
+        &lt;h2&gt;はじめに&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;はじめに&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e3%81%af%e3%81%98%e3%82%81%e3%81%ab&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;2026/12/13（日）に開催された、多摩.dev 初のカンファレンス・&lt;a href=&#34;https://tamadev.jp/events/20261213/&#34;target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;TechTAMA 2026 Conference&lt;/a&gt; に、当日スタッフ兼登壇者として参加してきました。&lt;/p&gt;
+&lt;h2&gt;当日スタッフとして&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;当日スタッフとして&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e5%bd%93%e6%97%a5%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95%e3%81%a8%e3%81%97%e3%81%a6&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;h3&gt;スタッフ募集に手を挙げた理由&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;スタッフ募集に手を挙げた理由&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95%e5%8b%9f%e9%9b%86%e3%81%ab%e6%89%8b%e3%82%92%e6%8c%99%e3%81%92%e3%81%9f%e7%90%86%e7%94%b1&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;カンファレンスのスタッフを担当するのは、今回が初めてでした。&lt;/p&gt;
+&lt;p&gt;これまでも別のカンファレンスで当日スタッフに手を挙げようとしたことがあります（iOSDC Japan 大好きです）。
+ただ、仕事の都合などで、当日確実に参加できるかどうかもわからず躊躇していました。&lt;/p&gt;
+&lt;p&gt;TechTAMA 2026 Conference は会場が多摩.dev の通常回でもおなじみの聖蹟桜ヶ丘で、休日開催でもあったので、参加は可能でした。
+手を挙げた理由のひとつは、私自身が多摩.dev に助けられているためです。多摩.dev をきっかけに&lt;a href=&#34;https://yagamo-style.com/2026/scrumfestkanazawa/&#34;&gt;スクラムフェス金沢に登壇&lt;/a&gt;することになったことや、リクエストをいただいて&lt;a href=&#34;https://yagamo-style.com/2026/tamadev-soba-2026/&#34;&gt;サブイベントを開催&lt;/a&gt;することになったことが挙げられます。&lt;/p&gt;
+&lt;p&gt;そして、何より私が多摩.dev の趣旨に賛同しているためです。&lt;/p&gt;
+&lt;iframe title=&#34;多摩.devをはじめます&#34; src=&#34;https://speakerdeck.com/player/2a65af301a5247c5a5d93443d16cb17f?slide=8&amp;amp;title=false&#34; style=&#34;width:100%; height:auto; aspect-ratio:710/399; border:0;&#34; allowfullscreen&gt;&lt;/iframe&gt;
+&lt;p&gt;&lt;a href=&#34;https://speakerdeck.com/hiliteeternal/duo-mo-dot-devwohazimemasu?slide=8&#34;target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;多摩.devをはじめます（髙橋さん） - Speaker Deck&lt;/a&gt;&lt;/p&gt;
+&lt;h3&gt;練度の高いスタッフ陣&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;練度の高いスタッフ陣&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e7%b7%b4%e5%ba%a6%e3%81%ae%e9%ab%98%e3%81%84%e3%82%b9%e3%82%bf%e3%83%83%e3%83%95%e9%99%a3&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;私以外のほとんどのスタッフは、これまでもカンファレンスのスタッフや運営をしてきた方々でした。
+そのため、初参加の私でも安心して仕事ができました。&lt;/p&gt;
+&lt;p&gt;また、唯一のコアスタッフである主催の髙橋さんが事前にトークの採択・タイムテーブル作成・施設予約・パンフレット作成と印刷・登壇者やスタッフの缶バッジ製作などほぼすべての準備を済ませてくださっており、当日スタッフは本当に当日現場に行けば作業できる状態でした。&lt;/p&gt;
+&lt;p&gt;反省点としては、受付の私がテンパってカンパのお願いをほとんどアナウンスできなかった点です。
+今回は企業スポンサーを募らず、カンパをいただいての開催だったので、もっと協力したかったです。&lt;/p&gt;
+&lt;p&gt;もちろん、強制ではないのでその点は安心して今後もご参加ください！&lt;/p&gt;
+&lt;h2&gt;登壇者として&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;登壇者として&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e7%99%bb%e5%a3%87%e8%80%85%e3%81%a8%e3%81%97%e3%81%a6&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;&amp;ldquo;草を食べる話で広がった 人とのつながり -自己開示と HRT から場について考える-&amp;rdquo; というタイトルで登壇してきました。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://speakerdeck.com/aokiplayer/eating-weeds-growing-connections&#34;target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;登壇資料（Speaker Deck）&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;多摩川トラック・大栗川トラックが合流した LT 前最後のトークだったので「裏キーノートだ！」との声をいただきながらの登壇でした。
+もちろん、主催者にそんな意図はなかったと思いますが、確かにタイムテーブルを見るとそう見えなくもないので緊張しました。&lt;/p&gt;
+&lt;h3&gt;伝えたかったこと&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;伝えたかったこと&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e4%bc%9d%e3%81%88%e3%81%9f%e3%81%8b%e3%81%a3%e3%81%9f%e3%81%93%e3%81%a8&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;私はかつて、コミュニティや企業などさまざまな場で、パワハラ、カツアゲ、物理的暴力、陰口など、非常に辛い経験をしてきました。&lt;/p&gt;
+&lt;p&gt;この 1 年くらいは一貫して、そんな思いをする人を少しでも減らしたくてカンファレンスで登壇してきました。&lt;/p&gt;
+&lt;p&gt;今回は HRT（謙虚・尊敬・信頼）と NVC（非暴力コミュニケーション）についてお話ししました。&lt;/p&gt;
+&lt;p&gt;多摩.dev をはじめとした現在のコミュニティでは HRT が大切にされています。
+エンジニアの集まりで草を食べる話をしても、批判せずに受け入れてくれるような場です。
+そういう場を企業組織でもみなさんに実現していただきたいとの思いでした。&lt;/p&gt;
+&lt;p&gt;ただ、コミュニティと営利企業では性質が異なるため、NVC などのコミュニケーション方法も必要と考えました。&lt;/p&gt;
+&lt;h3&gt;みなさんと一緒に学んでいきたい&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;みなさんと一緒に学んでいきたい&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e3%81%bf%e3%81%aa%e3%81%95%e3%82%93%e3%81%a8%e4%b8%80%e7%b7%92%e3%81%ab%e5%ad%a6%e3%82%93%e3%81%a7%e3%81%84%e3%81%8d%e3%81%9f%e3%81%84&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h3&gt;&lt;p&gt;伝えたかったことは上記ですが、偉そうに語っている私も職場では実現できていないです。
+それも含めて、みなさんにお伝えしたかったです。&lt;/p&gt;
+&lt;p&gt;だからこそ、コミュニティという場で、成功・失敗・試行錯誤・アイディアなどをみなさんと対話しながら、一緒に学び、解決していきたいです。
+多摩.dev の現地でも、オンラインでも、お話ししましょう。&lt;/p&gt;
+&lt;h2&gt;最後に&lt;span class=&#34;hx:absolute hx:-mt-20&#34; id=&#34;最後に&#34;&gt;&lt;/span&gt;
+    &lt;a href=&#34;#%e6%9c%80%e5%be%8c%e3%81%ab&#34; class=&#34;subheading-anchor&#34; aria-label=&#34;このセクションへのパーマリンク&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&lt;p&gt;私は IT 技術のトレーナーという立場で、テクノロジーにフォーカスしてお仕事をしています。
+ですが、ここ 1 年くらいコミュニティに参加して発信し続けてきた中で、自分の興味は完全に「人」に移ってきました。
+人がパフォーマンスを出すには、HRT を大切にした場が必要と考えます。&lt;/p&gt;
+&lt;p&gt;来年はどうなるかわかりませんが、そういう場づくりに関係する活動をしていきたいと思っています。&lt;/p&gt;
+
+      </description>
+    </item>
     
     <item>
       <title>多摩.dev で多摩川を味わうことになった（みんなで）</title>
